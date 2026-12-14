@@ -16,7 +16,7 @@ class BaseModel(PydanticBaseModel):
 if TYPE_CHECKING:
     Int64 = int
 else:
-    # We can only serialise int64s with orjson/msgpack.
+    # Limit integers to the range supported by meteorjson and MessagePack.
     Int64 = Annotated[int, Field(gt=-(2**63), lt=2**63)]
 
 # KwargTypes matches the type annotation of the same name from pytket.utils.results.
