@@ -91,10 +91,10 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1759386674,
+        "lastModified": 1797024251,
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "625ad6366178f03acd79f9e3822606dd7985b657",
+        "rev": "5845f98838c97f955775009bea141c8e442b692c",
         "type": "github"
       },
       "original": {
