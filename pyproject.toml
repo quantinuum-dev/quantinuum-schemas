@@ -1,6 +1,6 @@
 [project]
 name = "quantinuum-schemas"
-version = "8.1.1"
+version = "8.1.3"
 description = "Shared data models for Quantinuum."
 authors = [
     {name = "Matthew Burke", email = "matthew.burke@quantinuum.com"},
