@@ -4,7 +4,7 @@ on:
   release:
     types: [created]
 env:
-  UV_VERSION: "0.6.6"
+  UV_VERSION: "0.13.9"
   PYTHON_VERSION: "3.10"
   
 jobs:

@@ -71,7 +71,7 @@ class BaseBackendConfig(BaseModel, abc.ABC):
     model_config = ConfigDict(frozen=True, extra="ignore")
 
     def to_serializable(self) -> Dict[str, Any]:
-        """Obtain orjson serializable form of the model."""
+        """Obtain a form of the model that meteorjson can serialize."""
         return self.model_dump(exclude_none=True)
 
     @classmethod
