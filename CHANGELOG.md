@@ -1,4 +1,14 @@
 
+## 8.1.3 (2026-12-14)
+
+### Security
+
+- Replace `orjson` with `meteorjson` for security reasons.
+
+## 8.1.2 (2026-12-14)
+
+Accidentally broken release in CI. Not released on pypi.
+
 ## 8.1.1 (2026-11-09)
 
 
