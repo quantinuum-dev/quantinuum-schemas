@@ -29,8 +29,8 @@ dependencies = [
 ]
 
 [project.urls]
-homepage = "https://github.com/CQCL/quantinuum-schemas"
-repository = "https://github.com/CQCL/quantinuum-schemas"
+homepage = "https://github.com/quantinuum-dev/quantinuum-schemas"
+repository = "https://github.com/quantinuum-dev/quantinuum-schemas"
 
 [build-system]
 requires = ["hatchling"]
